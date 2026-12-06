@@ -21,6 +21,9 @@ If you submit an Pull Request (PR) by Claude, ChatGPT, or any other Generative A
 
 If you open an issue with content by Claude, ChatGPT, or any other Generative AI technology, we will (grudgingly) help and/or resolve it.
 
+### I don't speak English fluently, can I use Generative AI/Machine Translation to Translate from my Native Language?
+Sure. It doesn't impact the security of the project, and if it's being used for accessibility purposes (such as language barriers), we will allow it's usage to help communicate with us about any Bugs/Issues/Pull Requests. However, please do not lean on it/use it in your code contributions, as this violates our policy.
+
 ### You can't avoid AI forever, you should use Claude/ChatGPT!
 No, we acknowledge that AI isn't always avoidable. We intend to do our best to avoid using this technology, or merging PRs with this technology used, however sometimes content created with Generative AI may slip through the cracks and careful moderation. We can only endeavor to do our best, however sometimes our best is not always going to notice stuff that isn't human written.
 
