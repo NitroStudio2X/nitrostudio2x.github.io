@@ -30,7 +30,7 @@ git clone https://github.com/NitroStudio2X/GotaSoundBank
 ----
 Your repository is now prepared and ready for compiling.
 
-## 2. Compiling on Visual Studio Code
+## 2. Compiling
 **Note:** When compiling on Visual Studio Code, please note that the WinForms version ``Nitro Studio 2X - WinForms`` will only run if you are on a Windows Operating System, or use Wine. We are currently working on a Cross-Platform version, with more information To Be Released.
 
 You should be in the root folder of the repository. To start with, you need to run several commands to ensure that the NuGet packages have been restored successfully. Run the following command:
